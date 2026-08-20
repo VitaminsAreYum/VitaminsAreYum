@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="YOUR-DARKMODE-IMAGE">
- <source media="(prefers-color-scheme: light)" srcset="YOUR-LIGHTMODE-IMAGE">
- <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
+ <source media="(prefers-color-scheme: dark)" srcset="https://preview.redd.it/the-original-screaming-crying-cat-meme-image-and-the-cat-v0-9jtpohdc29pe1.png?width=300&format=png&auto=webp&s=d5ee76cb8488819d2830d7eb4a353c272134a5ab">
+ <source media="(prefers-color-scheme: light)" srcset="https://preview.redd.it/the-original-screaming-crying-cat-meme-image-and-the-cat-v0-9jtpohdc29pe1.png?width=300&format=png&auto=webp&s=d5ee76cb8488819d2830d7eb4a353c272134a5ab">
+ <img alt="YOUR-ALT-TEXT" src="https://preview.redd.it/the-original-screaming-crying-cat-meme-image-and-the-cat-v0-9jtpohdc29pe1.png?width=300&format=png&auto=webp&s=d5ee76cb8488819d2830d7eb4a353c272134a5ab">
 </picture>
